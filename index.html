@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -13,10 +13,7 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
-    <script
-      defer
-      src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"
-    ></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 
     <link href="./src/output.css" rel="stylesheet" />
     <script src="./js/scripts.js" defer></script>
@@ -40,10 +37,7 @@
     <nav id="mobile" class="flex justify-between my-8 items-center">
       <h1 class="font-bold text-4xl text-black py-3">Eduardo Souza</h1>
       <div x-data="{ open: false }" class="relative inline-block text-left">
-        <button
-          @click="open = !open"
-          class="bg-black text-white px-4 py-2 rounded"
-        >
+        <button @click="open = !open" class="bg-black text-white px-4 py-2 rounded">
           <i class="text-white bi bi-list"></i>
         </button>
         <div
@@ -52,15 +46,9 @@
           class="absolute mt-2 right-0 w-48 bg-white border border-gray-300 rounded shadow-lg"
         >
           <a class="block px-4 py-2 hover:bg-gray-100" href="#about">About</a>
-          <a class="block px-4 py-2 hover:bg-gray-100" href="#experience"
-            >Experience</a
-          >
-          <a class="block px-4 py-2 hover:bg-gray-100" href="#projects"
-            >Projects</a
-          >
-          <a class="block px-4 py-2 hover:bg-gray-100" href="#contact"
-            >Contact</a
-          >
+          <a class="block px-4 py-2 hover:bg-gray-100" href="#experience">Experience</a>
+          <a class="block px-4 py-2 hover:bg-gray-100" href="#projects">Projects</a>
+          <a class="block px-4 py-2 hover:bg-gray-100" href="#contact">Contact</a>
         </div>
       </div>
     </nav>
@@ -69,21 +57,13 @@
       id="profile"
       class="flex items-center flex-col my-16 lg:flex-row justify-center gap-12"
     >
-      <img
-        src="./assets/profile_1.png"
-        class="rounded-2xl w-80 shadow-lg"
-        lt="Eduardo Souza"
-      />
+      <img src="./assets/profile_1.png" class="rounded-2xl w-80 shadow-lg" lt="Eduardo Souza" />
       <div class="py-8 text-zinc-600 text-center">
         <p>Hello, I'm</p>
         <h1 class="font-medium text-4xl text-black py-3">Eduardo Souza</h1>
         <p>Fullstack Developer</p>
         <nav class="my-5">
-          <a
-            href="#"
-            class="py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black"
-            >Download CV</a
-          >
+          <a href="#" class="py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black">Download CV</a>
           <a
             href="mailto:santos934510@gmail.com?subject=Contato%20Portfólio&body=Olá%20Eduardo,%20gostaria%20de%20entrar%20em%20contato."
             class="py-2 px-6 ml-1 rounded-4xl mb-6 text-white bg-black"
@@ -95,10 +75,7 @@
           <a href="https://github.com/Eduardoss45" target="_blank" class="m-3"
             ><i class="text-black text-4xl bi bi-github"></i
           ></a>
-          <a
-            href="https://www.linkedin.com/in/eduardo-souza432"
-            target="_blank"
-            class="m-3"
+          <a href="https://www.linkedin.com/in/eduardo-souza432" target="_blank" class="m-3"
             ><i class="text-black text-4xl bi bi-linkedin"></i
           ></a>
         </nav>
@@ -111,34 +88,26 @@
       <div class="md:flex">
         <div class="md:flex flex-col">
           <div class="md:flex gap-12">
-            <div
-              class="my-4 w-full border border-zinc-300 rounded-2xl p-8 bg-zinc-50"
-            >
+            <div class="my-4 w-full border border-zinc-300 rounded-2xl p-8 bg-zinc-50">
               <i class="text-3xl text-black bi bi-award"></i>
               <h3 class="text-2xl text-black font-bold pb-2">Experience</h3>
-              <p class="pt-2">4 years <br />Full-stack Development</p>
+              <p class="pt-2">3 years <br />Full-stack Development</p>
             </div>
-            <div
-              class="my-4 w-full text-center border border-zinc-300 rounded-2xl p-8 bg-zinc-50"
-            >
+            <div class="my-4 w-full text-center border border-zinc-300 rounded-2xl p-8 bg-zinc-50">
               <i class="text-3xl text-black bi bi-book-half"></i>
               <h3 class="text-2xl text-black font-bold pb-2">Education</h3>
               <p class="pt-2">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit
-                dicta similique, enim exercitationem ipsam nemo, omnis corrupti
-                dolorem vero asperiores dignissimos commodi eveniet rem. Porro
-                dignissimos dicta ratione odio recusandae!
+                Technical High School Diploma in Systems Analysis and Development from ETEC (Centro
+                Estadual de Educação Tecnológica Paula Souza), with a focus on software development,
+                programming logic, and computer systems fundamentals.
               </p>
             </div>
           </div>
           <p class="text-justify pb-4">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio nemo
-            ipsa quasi accusamus, quisquam quam dicta vel tempore possimus
-            corporis nobis non voluptatibus nisi praesentium ea? Optio facilis
-            asperiores quam? Molestias perferendis natus obcaecati tenetur
-            commodi cupiditate quam id possimus et ab, modi impedit ducimus
-            vitae earum. Numquam dolores id voluptatum corrupti, laboriosam
-            soluta, quae et tenetur fuga nihil totam?
+            I have five years of experience studying programming, including two years working as a
+            freelance developer and three years as a full-stack developer, my current
+            specialization. I am focused on continuous technical growth and plan to pursue a
+            Software Engineering degree to advance toward an international career.
           </p>
         </div>
       </div>
@@ -148,112 +117,129 @@
       <p>Explore My</p>
       <h1 class="font-medium text-4xl text-black py-3">Experience</h1>
       <div class="lg:flex gap-12">
-        <div
-          class="border rounded-2xl my-3 py-12 bg-zinc-50 border-zinc-300 md:w-full"
-        >
-          <h2 class="text-2xl font-bold pb-2 text-black">
-            Front-end Development
-          </h2>
-          <ul>
-            <div class="flex pl-7 items-center gap-3">
-              <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-              <h3 class="text-black text-xl font-extralight">HTML</h3>
-            </div>
-            <p class="text-xs font-bold text-left pl-7">Experienced</p>
-            <div class="flex pl-7 items-center gap-3">
-              <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-              <h3 class="text-black text-xl font-extralight">CSS</h3>
-            </div>
-            <p class="text-xs font-bold text-left pl-7">Experienced</p>
-            <div class="flex pl-7 items-center gap-3">
-              <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-              <h3 class="text-black text-xl font-extralight">React</h3>
-            </div>
-            <p class="text-xs font-bold text-left pl-7">Intermediate</p>
-            <div class="flex pl-7 items-center gap-3">
-              <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-              <h3 class="text-black text-xl font-extralight">JavaScript</h3>
-            </div>
-            <p class="text-xs font-bold text-left pl-7">Experienced</p>
-            <div class="flex pl-7 items-center gap-3">
-              <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-              <h3 class="text-black text-xl font-extralight">Bootstrap</h3>
-            </div>
-            <p class="text-xs font-bold text-left pl-7">Experienced</p>
-            <div class="flex pl-7 items-center gap-3">
-              <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-              <h3 class="text-black text-xl font-extralight">Angular</h3>
-            </div>
-            <p class="text-xs font-bold text-left pl-7">Experienced</p>
-            <div class="flex pl-7 items-center gap-3">
-              <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-              <h3 class="text-black text-xl font-extralight">TypeScript</h3>
-            </div>
-            <p class="text-xs font-bold text-left pl-7">Intermediate</p>
-            <div class="flex pl-7 items-center gap-3">
-              <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-              <h3 class="text-black text-xl font-extralight">Vue.js</h3>
-            </div>
-            <p class="text-xs font-bold text-left pl-7">Intermediate</p>
+        <div class="border rounded-2xl my-3 py-12 bg-zinc-50 border-zinc-300 md:w-full">
+          <h2 class="text-2xl font-bold pb-2 text-black">Front-end Development</h2>
+          <ul class="space-y-2">
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">HTML</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">CSS</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">React</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">React Native</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">
+                  Tailwind CSS, Bootstrap, SASS/SCSS
+                </h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">Next.js</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">TypeScript</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">Shadcn/ui</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
           </ul>
         </div>
-        <div
-          class="border rounded-2xl my-3 py-12 bg-zinc-50 border-zinc-300 md:w-full"
-        >
-          <h2 class="text-2xl font-bold pb-2 text-black">
-            Back-end Development
-          </h2>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">Node.js</h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Experienced</p>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">Express.js</h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Experienced</p>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">TypeScript</h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Intermediate</p>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">
-              JWT Authentication
-            </h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Experienced</p>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">
-              MongoDB & Mongoose
-            </h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Experienced</p>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">
-              MySQL & Sequelize
-            </h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Experienced</p>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">PostgreSQL</h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Intermediate</p>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">NestJS</h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Basic</p>
-          <div class="flex pl-7 items-center gap-3">
-            <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-            <h3 class="text-black text-xl font-extralight">Security</h3>
-          </div>
-          <p class="text-xs font-bold text-left pl-7">Learning</p>
+        <div class="border rounded-2xl my-3 py-12 bg-zinc-50 border-zinc-300 md:w-full">
+          <h2 class="text-2xl font-bold pb-2 text-black">Back-end Development</h2>
+
+          <ul class="space-y-2">
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">Node.js</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">Express</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">TypeScript</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">NestJS</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">SQL and NoSQL Databases</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">ORMs (Prisma, TypeORM)</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+
+            <li>
+              <div class="flex pl-7 items-center gap-3">
+                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
+                <h3 class="text-black text-xl font-extralight">Handlebars (SSR)</h3>
+              </div>
+              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
@@ -262,61 +248,52 @@
       <p>Browse My Recent</p>
       <h1 class="font-medium text-4xl text-black py-3">Projects</h1>
       <div class="lg:flex justify-center">
-        <div
-          class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4"
-        >
-          <!-- ! Colocar um projeto fullstack aqui -->
+        <div class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4">
           <div class="projects project__1"></div>
           <h2 class="text-2xl font-bold py-3">Project One</h2>
           <button
-            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black"
-            onclick="location.href=''"
+            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black cursor-pointer"
+            onclick="location.href = 'https://github.com/Eduardoss45/quickhost'"
           >
             Github
           </button>
           <button
-            class="border py-2 px-6 ml-1 rounded-4xl mb-6 text-white bg-black"
-            onclick="location.href=''"
+            class="border py-2 px-6 ml-1 rounded-4xl mb-6 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
+            disabled
           >
             Live Demo
           </button>
         </div>
       </div>
       <div class="lg:flex gap-12 justify-center md:w-full">
-        <div
-          class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4"
-        >
-          <!-- ! Colocar um projeto backend aqui -->
+        <div class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4">
           <div class="projects project__2"></div>
           <h2 class="text-2xl font-bold py-3">Project Two</h2>
           <button
-            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black"
-            onclick="location.href=''"
+            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black cursor-pointer"
+            onclick="location.href = 'https://github.com/Eduardoss45/task_manager'"
           >
             Github
           </button>
           <button
-            class="border py-2 px-6 ml-1 rounded-4xl mb-6 text-white bg-black"
-            onclick="location.href=''"
+            class="border py-2 px-6 ml-1 rounded-4xl mb-6 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
+            disabled
           >
             Live Demo
           </button>
         </div>
-        <div
-          class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4"
-        >
-          <!-- ! Colocar um projeto frontend aqui -->
+        <div class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4">
           <div class="projects project__3"></div>
           <h2 class="text-2xl font-bold py-3">Project Three</h2>
           <button
-            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black"
-            onclick="location.href=''"
+            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black cursor-pointer"
+            onclick="location.href = 'https://github.com/Eduardoss45/linkswift'"
           >
             Github
           </button>
           <button
-            class="border py-2 px-6 ml-1 rounded-4xl mb-6 text-white bg-black"
-            onclick="location.href=''"
+            class="border py-2 px-6 ml-1 rounded-4xl mb-6 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
+            disabled
           >
             Live Demo
           </button>
@@ -348,9 +325,7 @@
     <footer class="text-zinc-600 text-center">
       <ul class="py-6">
         <li>
-          <a
-            class="text-black font-medium text-xl border-b border-b-zinc-300 my-2"
-            href="#about"
+          <a class="text-black font-medium text-xl border-b border-b-zinc-300 my-2" href="#about"
             >About</a
           >
         </li>
@@ -362,16 +337,12 @@
           >
         </li>
         <li>
-          <a
-            class="text-black font-medium text-xl border-b border-b-zinc-300 my-2"
-            href="#projects"
+          <a class="text-black font-medium text-xl border-b border-b-zinc-300 my-2" href="#projects"
             >Projects</a
           >
         </li>
         <li>
-          <a
-            class="text-black font-medium text-xl border-b border-b-zinc-300 my-2"
-            href="#contact"
+          <a class="text-black font-medium text-xl border-b border-b-zinc-300 my-2" href="#contact"
             >Contact</a
           >
         </li>
