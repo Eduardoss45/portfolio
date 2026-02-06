@@ -71,10 +71,7 @@
             Download CV
           </a>
 
-          <a
-            href="mailto:santos934510@gmail.com?subject=Contato%20Portfólio&body=Olá%20Eduardo,%20gostaria%20de%20entrar%20em%20contato."
-            class="py-2 px-6 ml-1 rounded-4xl mb-6 text-white bg-black"
-          >
+          <a href="#contact-info" class="py-2 px-6 ml-1 rounded-4xl mb-6 text-white bg-black">
             Contact Info
           </a>
         </nav>
@@ -312,11 +309,25 @@
       <p>Get in Touch</p>
       <h1 class="font-medium text-4xl text-black py-3">Contact Me</h1>
 
-      <div class="border border-zinc-300 rounded-2xl p-6 bg-zinc-50">
-        <nav class="items-center flex gap-3">
-          <span><i class="text-3xl text-black bi bi-envelope-fill"></i></span>
-          <p class="text-black">santos934510@gmail.com</p>
-        </nav>
+      <div class="border border-zinc-300 rounded-2xl p-6 bg-zinc-50 gap-2" id="contact-info">
+        <div class="flex gap-3 items-center">
+          <div class="flex items-center gap-3">
+            <i class="text-3xl text-black bi bi-envelope-fill"></i>
+            <span class="text-black">santos934510@gmail.com</span>
+          </div>
+          <div>
+            <button
+              onclick="
+                navigator.clipboard.writeText('santos934510@gmail.com');
+                this.innerText = 'Copiado!';
+                setTimeout(() => (this.innerText = 'Copiar'), 1500);
+              "
+              class="bg-black hover:bg-transparent rounded-4xl text-sm px-4 py-2 transition text-white"
+            >
+              Copiar
+            </button>
+          </div>
+        </div>
         <nav class="items-center flex gap-3">
           <span><i class="text-3xl text-black bi bi-linkedin"></i></span>
           <a
@@ -354,7 +365,7 @@
           >
         </li>
       </ul>
-      <p>Copyright © 2025 Eduardo Souza. All Rights Reserved.</p>
+      <p>Copyright © 2026 Eduardo Souza. All Rights Reserved.</p>
     </footer>
   </body>
 </html>
