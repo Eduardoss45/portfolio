@@ -17,11 +17,11 @@
 
     <link href="./src/output.css" rel="stylesheet" />
     <script src="./js/scripts.js" defer></script>
-    <title>My Portfolio</title>
+    <title>Eduardo Souza Santos</title>
   </head>
-  <body class="container mx-auto p-8 lg:p-32">
+  <body class="container mx-auto p-2 lg:p-32">
     <nav id="desktop" class="flex justify-between mb-20">
-      <h1 class="font-light text-4xl">Eduardo Souza</h1>
+      <h1 class="font-light text-4xl">Eduardo Souza Santos</h1>
       <ul class="flex row gap-6">
         <li><a class="font-extralight text-2xl" href="#about">About</a></li>
         <li>
@@ -35,7 +35,7 @@
     </nav>
 
     <nav id="mobile" class="flex justify-between my-8 items-center">
-      <h1 class="font-bold text-4xl text-black py-3">Eduardo Souza</h1>
+      <h1 class="font-bold text-2xl text-black py-3">Eduardo Souza Santos</h1>
       <div x-data="{ open: false }" class="relative inline-block text-left">
         <button @click="open = !open" class="bg-black text-white px-4 py-2 rounded">
           <i class="text-white bi bi-list"></i>
@@ -57,14 +57,18 @@
       id="profile"
       class="flex items-center flex-col my-16 lg:flex-row justify-center gap-12"
     >
-      <img src="./assets/profile_1.png" class="rounded-2xl w-80 shadow-lg" lt="Eduardo Souza" />
+      <img
+        src="./assets/profile_1.png"
+        class="rounded-2xl w-80 shadow-lg"
+        lt="Eduardo Souza Santos"
+      />
       <div class="py-8 text-zinc-600 text-center">
         <p>Hello, I'm</p>
-        <h1 class="font-medium text-4xl text-black py-3">Eduardo Souza</h1>
+        <h1 class="font-medium text-4xl text-black py-3">Eduardo Souza Santos</h1>
         <p>Fullstack Developer</p>
         <nav class="my-5">
           <a
-            href="assets/cv/Eduardo_Souza_CV.pdf"
+            href="assets/cv/Eduardo_De_Souza_Santos_CV.pdf"
             class="py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black"
             download
           >
@@ -92,26 +96,35 @@
       <div class="md:flex">
         <div class="md:flex flex-col">
           <div class="md:flex gap-12">
-            <div class="my-4 w-full border border-zinc-300 rounded-2xl p-8 bg-zinc-50">
+            <div class="my-4 w-full border border-zinc-300 rounded-2xl p-4 md:p-8 bg-zinc-50">
               <i class="text-3xl text-black bi bi-award"></i>
               <h3 class="text-2xl text-black font-bold pb-2">Experience</h3>
-              <p class="pt-2">3 years <br />Full-stack Development</p>
+              <p class="pt-2">
+                Full Stack Development<br />
+                Academic projects, freelances and personal systems
+              </p>
             </div>
-            <div class="my-4 w-full text-center border border-zinc-300 rounded-2xl p-8 bg-zinc-50">
+            <div
+              class="my-4 w-full text-center border border-zinc-300 rounded-2xl p-4 md:p-8 bg-zinc-50"
+            >
               <i class="text-3xl text-black bi bi-book-half"></i>
               <h3 class="text-2xl text-black font-bold pb-2">Education</h3>
               <p class="pt-2">
-                Technical High School Diploma in Systems Analysis and Development from ETEC (Centro
-                Estadual de Educação Tecnológica Paula Souza), with a focus on software development,
-                programming logic, and computer systems fundamentals.
+                Technical Degree in Systems Analysis and Development (ETEC – Centro Estadual de
+                Educação Tecnológica Paula Souza), focused on programming logic, databases, system
+                modeling and full-stack development.
               </p>
             </div>
           </div>
           <p class="text-justify pb-4">
-            I have five years of experience studying programming, including two years working as a
-            freelance developer and three years as a full-stack developer, my current
-            specialization. I am focused on continuous technical growth and plan to pursue a
-            Software Engineering degree to advance toward an international career.
+            Full Stack Developer with practical experience in academic projects, freelance work and
+            personal initiatives, acting in the development of complete web applications and REST
+            APIs integrated with SQL and NoSQL databases, caches and external services.
+          </p>
+          <p class="text-justify">
+            I work on the continuous maintenance and evolution of systems, including bug fixing,
+            testing, monitoring and deploys, with a focus on performance, scalability and code
+            maintainability.
           </p>
         </div>
       </div>
@@ -121,6 +134,7 @@
       <p>Explore My</p>
       <h1 class="font-medium text-4xl text-black py-3">Experience</h1>
       <div class="lg:flex gap-12">
+        <!-- FRONTEND -->
         <div class="border rounded-2xl my-3 py-12 bg-zinc-50 border-zinc-300 md:w-full">
           <h2 class="text-2xl font-bold pb-2 text-black">Front-end Development</h2>
           <ul class="space-y-2">
@@ -129,29 +143,33 @@
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">HTML</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Semantic markup and accessibility</p>
             </li>
+
             <li>
               <div class="flex pl-7 items-center gap-3">
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">CSS</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Responsive layouts and design systems</p>
             </li>
+
             <li>
               <div class="flex pl-7 items-center gap-3">
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">React</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Component-based UIs and async state</p>
             </li>
+
             <li>
               <div class="flex pl-7 items-center gap-3">
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">React Native</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Mobile interfaces and shared logic</p>
             </li>
+
             <li>
               <div class="flex pl-7 items-center gap-3">
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
@@ -159,31 +177,40 @@
                   Tailwind CSS, Bootstrap, SASS/SCSS
                 </h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Styling, theming and UI consistency</p>
             </li>
+
             <li>
               <div class="flex pl-7 items-center gap-3">
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">Next.js</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">
+                SSR, routing and performance optimization
+              </p>
             </li>
+
             <li>
               <div class="flex pl-7 items-center gap-3">
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">TypeScript</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Type-safe components and contracts</p>
             </li>
+
             <li>
               <div class="flex pl-7 items-center gap-3">
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">Shadcn/ui</h3>
+                <h3 class="text-black text-xl font-extralight">shadcn/ui</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">
+                Reusable components and design consistency
+              </p>
             </li>
           </ul>
         </div>
+
+        <!-- BACKEND -->
         <div class="border rounded-2xl my-3 py-12 bg-zinc-50 border-zinc-300 md:w-full">
           <h2 class="text-2xl font-bold pb-2 text-black">Back-end Development</h2>
 
@@ -193,7 +220,7 @@
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">Node.js</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Backend services and async workflows</p>
             </li>
 
             <li>
@@ -201,7 +228,7 @@
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">Express</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">REST APIs and monolithic architectures</p>
             </li>
 
             <li>
@@ -209,7 +236,7 @@
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">TypeScript</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Typed services and shared contracts</p>
             </li>
 
             <li>
@@ -217,7 +244,7 @@
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">NestJS</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Modular architecture and microservices</p>
             </li>
 
             <li>
@@ -225,7 +252,9 @@
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">SQL and NoSQL Databases</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">
+                Data modeling and persistence strategies (PostgreSQL, MongoDB)
+              </p>
             </li>
 
             <li>
@@ -233,7 +262,7 @@
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">ORMs (Prisma, TypeORM)</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Migrations and database abstractions</p>
             </li>
 
             <li>
@@ -241,7 +270,7 @@
                 <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
                 <h3 class="text-black text-xl font-extralight">Handlebars (SSR)</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">Experienced</p>
+              <p class="text-xs font-bold text-left pl-7">Server-side rendering and templating</p>
             </li>
           </ul>
         </div>
@@ -309,7 +338,7 @@
       <p>Get in Touch</p>
       <h1 class="font-medium text-4xl text-black py-3">Contact Me</h1>
 
-      <div class="border border-zinc-300 rounded-2xl p-6 bg-zinc-50 gap-2" id="contact-info">
+      <div class="border border-zinc-300 rounded-2xl p-4 md:p-8 bg-zinc-50 gap-2" id="contact-info">
         <div class="flex gap-3 items-center">
           <div class="flex items-center gap-3">
             <i class="text-3xl text-black bi bi-envelope-fill"></i>
@@ -365,7 +394,7 @@
           >
         </li>
       </ul>
-      <p>Copyright © 2026 Eduardo Souza. All Rights Reserved.</p>
+      <p>Copyright © 2026 Eduardo Souza Santos. All Rights Reserved.</p>
     </footer>
   </body>
 </html>
