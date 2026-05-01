@@ -13,17 +13,17 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 
     <link href="./src/output.css" rel="stylesheet" />
     <script src="./js/scripts.js" defer></script>
-    <title>Eduardo Souza Santos</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <title>Eduardo De Souza Santos</title>
   </head>
   <body class="container mx-auto p-2 lg:p-32">
     <nav id="desktop" class="flex justify-between mb-20">
-      <h1 class="font-light text-4xl">Eduardo Souza Santos</h1>
+      <h1 class="font-light text-4xl">Eduardo De Souza Santos</h1>
       <ul class="flex row gap-6">
-       <li><a class="font-extralight text-2xl" href="#about">Sobre</a></li>
+        <li><a class="font-extralight text-2xl" href="#about">Sobre</a></li>
         <li>
           <a class="font-extralight text-2xl" href="#experience">Experiência</a>
         </li>
@@ -35,7 +35,7 @@
     </nav>
 
     <nav id="mobile" class="flex justify-between my-8 items-center">
-      <h1 class="font-bold text-2xl text-black py-3">Eduardo Souza Santos</h1>
+      <h1 class="font-bold text-2xl text-black py-3">Eduardo De Souza Santos</h1>
       <div x-data="{ open: false }" class="relative inline-block text-left">
         <button @click="open = !open" class="bg-black text-white px-4 py-2 rounded">
           <i class="text-white bi bi-list"></i>
@@ -45,7 +45,7 @@
           @click.outside="open = false"
           class="absolute mt-2 right-0 w-48 bg-white border border-gray-300 rounded shadow-lg"
         >
-           <a class="block px-4 py-2 hover:bg-gray-100" href="#about">Sobre</a>
+          <a class="block px-4 py-2 hover:bg-gray-100" href="#about">Sobre</a>
           <a class="block px-4 py-2 hover:bg-gray-100" href="#experience">Experiência</a>
           <a class="block px-4 py-2 hover:bg-gray-100" href="#projects">Projetos</a>
           <a class="block px-4 py-2 hover:bg-gray-100" href="#contact">Contato</a>
@@ -60,24 +60,30 @@
       <img
         src="./assets/profile_1.png"
         class="rounded-2xl w-80 shadow-lg"
-        lt="Eduardo Souza Santos"
+        lt="Eduardo De Souza Santos"
       />
       <div class="py-8 text-zinc-600 text-center">
         <p>Olá, eu sou</p>
-        <h1 class="font-medium text-4xl text-black py-3">Eduardo Souza Santos</h1>
-        <p>Desenvolvedor Fullstack</p>
-        <nav class="my-5">
+        <h1 class="font-medium text-4xl text-black py-3">Eduardo De Souza Santos</h1>
+        <p>Desenvolvedor Fullstack | Backend</p>
+        <nav class="my-5 flex flex-wrap justify-center gap-2">
           <a
-            href="assets/cv/Eduardo_De_Souza_Santos_CV.pdf"
-            class="py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black"
+            href="assets/cv/Eduardo_De_Souza_Santos_Full_Stack_CV.pdf"
+            class="py-2 px-6 rounded-4xl text-white bg-black"
             download
           >
-            Baixar CV
+            CV Fullstack
           </a>
 
-          <a href="#contact-info" class="py-2 px-6 ml-1 rounded-4xl mb-6 text-white bg-black">
-            Contato
+          <a
+            href="assets/cv/Eduardo_De_Souza_Santos_Backend_CV.pdf"
+            class="py-2 px-6 rounded-4xl text-white bg-black"
+            download
+          >
+            CV Backend
           </a>
+
+          <a href="#contact-info" class="py-2 px-6 rounded-4xl text-white bg-black"> Contato </a>
         </nav>
         <nav class="my-2 text-center">
           <a href="https://github.com/Eduardoss45" target="_blank" class="m-3"
@@ -100,8 +106,8 @@
               <i class="text-3xl text-black bi bi-award"></i>
               <h3 class="text-2xl text-black font-bold pb-2">Experiência</h3>
               <p class="pt-2">
-                Desenvolvimento Full Stack<br />
-                Projetos acadêmicos, freelances e sistemas pessoais
+                Desenvolvimento Full Stack com foco em backend, atuando na construção de APIs,
+                sistemas distribuídos e aplicações orientadas a eventos.
               </p>
             </div>
             <div
@@ -117,14 +123,12 @@
             </div>
           </div>
           <p class="text-justify pb-4">
-            Desenvolvedor Full Stack com experiência prática em projetos acadêmicos, freelances e
-            iniciativas pessoais, atuando no desenvolvimento de aplicações web completas e APIs REST
-            integradas com bancos SQL e NoSQL, caches e serviços externos.
+            Atuo na construção de sistemas distribuídos baseados em mensageria e eventos, com foco
+            em consistência eventual, rastreabilidade e resiliência.
           </p>
           <p class="text-justify">
-            Atuo na manutenção e evolução contínua de sistemas, incluindo correção de bugs, testes,
-            monitoramento e deploys, com foco em performance, escalabilidade e manutenibilidade do
-            código.
+            Arquiteturas que utilizo frequentemente envolvem processamento assíncrono, filas,
+            workers e comunicação entre serviços com foco em desacoplamento.
           </p>
         </div>
       </div>
@@ -133,114 +137,145 @@
     <section id="experience" class="text-center my-16 text-zinc-600">
       <p>Explore minhas</p>
       <h1 class="font-medium text-4xl text-black py-3">Tecnologias</h1>
-      <div class="lg:flex gap-12">
+
+      <div class="max-w-4xl mx-auto space-y-6">
         <!-- FRONTEND -->
-        <div class="border rounded-2xl my-3 py-12 bg-zinc-50 border-zinc-300 md:w-full">
-          <h2 class="text-2xl font-bold pb-2 text-black">Front-end</h2>
+        <div class="border rounded-2xl bg-zinc-50 border-zinc-300 p-6 text-left">
+          <h2 class="text-xl font-bold pb-4 text-black text-center">Front-end</h2>
 
-          <ul class="space-y-2">
+          <ul class="space-y-4">
             <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">React</h3>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">React</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">
-                Interfaces baseadas em componentes e gerenciamento de estado assíncrono
-              </p>
+              <p class="text-xs font-bold pl-7">Interfaces baseadas em componentes</p>
             </li>
 
             <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">Next.js</h3>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">Next.js</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">SSR, SPA e otimização de performance</p>
-            </li>
-
-            <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">TypeScript</h3>
-              </div>
-              <p class="text-xs font-bold text-left pl-7">
-                Tipagem forte e contratos compartilhados com backend
-              </p>
-            </li>
-
-            <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">Tailwind CSS</h3>
-              </div>
-              <p class="text-xs font-bold text-left pl-7">
-                Estilização utilitária e consistência de UI
-              </p>
+              <p class="text-xs font-bold pl-7">SSR e otimização de performance</p>
             </li>
           </ul>
         </div>
 
         <!-- BACKEND -->
-        <div class="border rounded-2xl my-3 py-12 bg-zinc-50 border-zinc-300 md:w-full">
-          <h2 class="text-2xl font-bold pb-2 text-black">Back-end</h2>
+        <div class="border rounded-2xl bg-zinc-50 border-zinc-300 p-6 text-left">
+          <h2 class="text-xl font-bold pb-4 text-black text-center">Back-end</h2>
 
-          <ul class="space-y-2">
+          <ul class="space-y-5">
+            <!-- NODE CORE -->
             <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">Node.js (TypeScript) / NestJS</h3>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">Node.js (TypeScript)</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">
-                Serviços backend e APIs com arquitetura modular
+              <p class="text-xs font-bold pl-7">
+                Desenvolvimento de APIs e serviços backend com foco em performance, controle de
+                fluxo e baixo nível de abstração
               </p>
             </li>
 
+            <!-- SPRING -->
             <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">APIs e Comunicação</h3>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">Java (Spring Boot)</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">
-                REST, gRPC, WebSocket e integração entre serviços
+              <p class="text-xs font-bold pl-7">
+                APIs robustas, arquitetura enterprise, padrões MVC e sistemas escaláveis
               </p>
             </li>
 
+            <!-- EXPRESS -->
             <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">Mensageria e Assíncrono</h3>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">Express.js</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">
-                RabbitMQ, filas, workers e pipelines assíncronos
+              <p class="text-xs font-bold pl-7">
+                APIs REST leves com controle direto de middleware e rotas
               </p>
             </li>
 
+            <!-- NEST -->
             <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">Arquitetura</h3>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">NestJS</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">
-                Microserviços, monólitos modulares, event-driven e desacoplamento
+              <p class="text-xs font-bold pl-7">
+                Arquitetura modular, DI (dependency injection) e padrões enterprise para
+                escalabilidade
               </p>
             </li>
 
+            <!-- ADONIS -->
             <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">Resiliência e Consistência</h3>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">AdonisJS</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">
-                Circuit breaker, DLQ, fallback e controle de concorrência
+              <p class="text-xs font-bold pl-7">
+                Framework opinativo com estrutura MVC completa e foco em produtividade
               </p>
             </li>
 
+            <!-- APIs / COMM -->
             <li>
-              <div class="flex pl-7 items-center gap-3">
-                <span><i class="text-black bi bi-bookmark-check-fill"></i></span>
-                <h3 class="text-black text-xl font-extralight">Dados</h3>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">APIs e Comunicação</h3>
               </div>
-              <p class="text-xs font-bold text-left pl-7">
-                PostgreSQL, MongoDB e Redis (persistência e cache)
+              <p class="text-xs font-bold pl-7">
+                REST, gRPC, WebSocket e comunicação orientada a eventos (event-driven)
+              </p>
+            </li>
+
+            <!-- MESSAGING -->
+            <li>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">Mensageria e Assíncrono</h3>
+              </div>
+              <p class="text-xs font-bold pl-7">
+                RabbitMQ, Kafka, workers e pipelines assíncronos com processamento distribuído
+              </p>
+            </li>
+
+            <!-- ARCH -->
+            <li>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">Arquitetura</h3>
+              </div>
+              <p class="text-xs font-bold pl-7">
+                Microserviços, monólitos modulares e sistemas orientados a eventos
+              </p>
+            </li>
+
+            <!-- RELIABILITY -->
+            <li>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">Resiliência e Consistência</h3>
+              </div>
+              <p class="text-xs font-bold pl-7">
+                Retry, DLQ, circuit breaker, idempotência e controle de concorrência
+              </p>
+            </li>
+
+            <!-- DATA -->
+            <li>
+              <div class="flex items-center gap-3">
+                <i class="text-black bi bi-bookmark-check-fill"></i>
+                <h3 class="text-black text-lg font-light">Dados</h3>
+              </div>
+              <p class="text-xs font-bold pl-7">
+                PostgreSQL, MySQL, MongoDB e Redis para persistência e cache
               </p>
             </li>
           </ul>
@@ -251,94 +286,184 @@
     <section id="projects" class="text-center my-16 text-zinc-600">
       <p>Veja meus</p>
       <h1 class="font-medium text-4xl text-black py-3">Projetos</h1>
-      <div class="lg:flex justify-center">
-        <div class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4">
-          <div class="projects project__1"></div>
-          <h2 class="text-2xl font-bold py-3">Project One</h2>
-          <button
-            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black cursor-pointer"
-            onclick="location.href = 'https://github.com/Eduardoss45/quickhost'"
-          >
-            Github
-          </button>
-          <button
-            class="border py-2 px-6 ml-1 rounded-4xl mb-6 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
-            disabled
-          >
-            Live Demo
-          </button>
+
+      <!-- QUICKHOST -->
+      <div class="border border-zinc-300 my-6 py-4 rounded-2xl bg-zinc-50 lg:p-6 max-w-4xl mx-auto">
+        <div class="projects project__1"></div>
+        <h2 class="text-2xl font-bold py-3">QuickHost</h2>
+
+        <button
+          class="border py-2 px-6 mr-1 rounded-4xl mb-4 text-white bg-black"
+          onclick="window.open('https://github.com/Eduardoss45/quickhost', '_blank')"
+        >
+          Github
+        </button>
+
+        <button
+          class="border py-2 px-6 ml-1 rounded-4xl mb-4 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
+          disabled
+        >
+          Live Demo
+        </button>
+
+        <!-- QUICKHOST CAROUSEL -->
+        <div class="flex justify-center my-6 px-4">
+          <div x-data="carousel(6, './assets/projects/quickhost')" class="w-full max-w-4xl">
+            <img
+              :src="`${base}/${index + 1}.png`"
+              class="w-full h-[420px] object-contain rounded-xl bg-zinc-900/5"
+            />
+
+            <div class="flex justify-between mt-3 items-center">
+              <button @click="prev()" class="px-3 py-1 bg-black text-white rounded">Prev</button>
+
+              <span class="text-sm text-zinc-600">
+                <span x-text="index + 1"></span> / <span x-text="total"></span>
+              </span>
+
+              <button @click="next()" class="px-3 py-1 bg-black text-white rounded">Next</button>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="lg:flex gap-12 justify-center md:w-full">
-        <div class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4">
-          <div class="projects project__2"></div>
-          <h2 class="text-2xl font-bold py-3">Project Two</h2>
-          <button
-            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black cursor-pointer"
-            onclick="location.href = 'https://github.com/Eduardoss45/task_manager'"
-          >
-            Github
-          </button>
-          <button
-            class="border py-2 px-6 ml-1 rounded-4xl mb-6 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
-            disabled
-          >
-            Live Demo
-          </button>
+
+      <!-- TASK MANAGER -->
+      <div class="border border-zinc-300 my-6 py-4 rounded-2xl bg-zinc-50 lg:p-6 max-w-4xl mx-auto">
+        <div class="projects project__2"></div>
+        <h2 class="text-2xl font-bold py-3">Task Manager</h2>
+
+        <button
+          class="border py-2 px-6 mr-1 rounded-4xl mb-4 text-white bg-black"
+          onclick="window.open('https://github.com/Eduardoss45/task_manager', '_blank')"
+        >
+          Github
+        </button>
+
+        <button
+          class="border py-2 px-6 ml-1 rounded-4xl mb-4 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
+          disabled
+        >
+          Live Demo
+        </button>
+
+        <!-- TASK MANAGER CAROUSEL -->
+        <div class="flex justify-center my-6 px-4">
+          <div x-data="carousel(5, './assets/projects/task-manager')" class="w-full max-w-4xl">
+            <img
+              :src="`${base}/${index + 1}.png`"
+              class="w-full h-[420px] object-contain rounded-xl bg-zinc-900/5"
+            />
+
+            <div class="flex justify-between mt-3 items-center">
+              <button @click="prev()" class="px-3 py-1 bg-black text-white rounded">Prev</button>
+
+              <span class="text-sm text-zinc-600">
+                <span x-text="index + 1"></span> / <span x-text="total"></span>
+              </span>
+
+              <button @click="next()" class="px-3 py-1 bg-black text-white rounded">Next</button>
+            </div>
+          </div>
         </div>
-        <div class="border border-zinc-300 my-3 py-1 rounded-2xl bg-zinc-50 lg:p-4">
-          <div class="projects project__3"></div>
-          <h2 class="text-2xl font-bold py-3">Project Three</h2>
-          <button
-            class="border py-2 px-6 mr-1 rounded-4xl mb-6 text-white bg-black cursor-pointer"
-            onclick="location.href = 'https://github.com/Eduardoss45/linkswift'"
-          >
-            Github
-          </button>
-          <button
-            class="border py-2 px-6 ml-1 rounded-4xl mb-6 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
-            disabled
-          >
-            Live Demo
-          </button>
+      </div>
+
+      <!-- LINKSWIFT -->
+      <div class="border border-zinc-300 my-6 py-4 rounded-2xl bg-zinc-50 lg:p-6 max-w-4xl mx-auto">
+        <div class="projects project__3"></div>
+        <h2 class="text-2xl font-bold py-3">LinkSwift</h2>
+
+        <button
+          class="border py-2 px-6 mr-1 rounded-4xl mb-4 text-white bg-black"
+          onclick="window.open('https://github.com/Eduardoss45/linkswift', '_blank')"
+        >
+          Github
+        </button>
+
+        <button
+          class="border py-2 px-6 ml-1 rounded-4xl mb-4 bg-zinc-400 text-zinc-700 cursor-not-allowed opacity-60"
+          disabled
+        >
+          Live Demo
+        </button>
+
+        <!-- LINKSWIFT CAROUSEL -->
+        <div class="flex justify-center my-6 px-4">
+          <div x-data="carousel(5, './assets/projects/linkswift')" class="w-full max-w-4xl">
+            <img
+              :src="`${base}/${index + 1}.png`"
+              class="w-full h-[420px] object-contain rounded-xl bg-zinc-900/5"
+            />
+
+            <div class="flex justify-between mt-3 items-center">
+              <button @click="prev()" class="px-3 py-1 bg-black text-white rounded">Prev</button>
+
+              <span class="text-sm text-zinc-600">
+                <span x-text="index + 1"></span> / <span x-text="total"></span>
+              </span>
+
+              <button @click="next()" class="px-3 py-1 bg-black text-white rounded">Next</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="text-center my-16 text-zinc-600">
-      <p>Entre em contato</p>
-      <h1 class="font-medium text-4xl text-black py-3">Contato</h1>
-
-      <div class="border border-zinc-300 rounded-2xl p-4 md:p-8 bg-zinc-50 gap-2" id="contact-info">
-        <div class="flex gap-3 items-center">
-          <div class="flex items-center gap-3">
-            <i class="text-3xl text-black bi bi-envelope-fill"></i>
-            <span class="text-black">santos934510@gmail.com</span>
-          </div>
-          <div>
-            <button
-              onclick="
-                navigator.clipboard.writeText('santos934510@gmail.com');
-                this.innerText = 'Copiado!';
-                setTimeout(() => (this.innerText = 'Copiar'), 1500);
-              "
-              class="bg-black hover:bg-transparent rounded-4xl text-sm px-4 py-2 transition text-white"
-            >
-              Copiar
-            </button>
-          </div>
+    <div class="border border-zinc-300 rounded-2xl p-4 md:p-8 bg-zinc-50 gap-2" id="contact-info">
+      <!-- EMAIL -->
+      <div class="flex gap-3 items-center justify-between">
+        <div class="flex items-center gap-3">
+          <i class="text-3xl text-black bi bi-envelope-fill"></i>
+          <span class="text-black">santos934510@gmail.com</span>
         </div>
-        <nav class="items-center flex gap-3">
-          <span><i class="text-3xl text-black bi bi-linkedin"></i></span>
-          <a
-            target="_blank"
-            class="text-black cursor-pointer"
-            href="https://www.linkedin.com/in/eduardo-souza432/"
-            >LinkedIn</a
-          >
-        </nav>
+
+        <button
+          onclick="
+            navigator.clipboard.writeText('santos934510@gmail.com');
+            this.innerText = 'Copiado!';
+            setTimeout(() => (this.innerText = 'Copiar'), 1500);
+          "
+          class="bg-black rounded-4xl text-sm px-4 py-2 transition text-white"
+        >
+          Copiar
+        </button>
       </div>
-    </section>
+
+      <!-- TELEFONE -->
+      <div class="flex gap-3 items-center justify-between mt-4">
+        <div class="flex items-center gap-3">
+          <i class="text-3xl text-black bi bi-telephone-fill"></i>
+          <span class="text-black">+55 16 99772-4259</span>
+        </div>
+
+        <button
+          onclick="
+            navigator.clipboard.writeText('+5516997724259');
+            this.innerText = 'Copiado!';
+            setTimeout(() => (this.innerText = 'Copiar'), 1500);
+          "
+          class="bg-black rounded-4xl text-sm px-4 py-2 transition text-white"
+        >
+          Copiar
+        </button>
+      </div>
+
+      <!-- LINKEDIN -->
+      <nav class="flex items-center justify-between mt-4">
+        <div class="flex items-center gap-3">
+          <i class="text-3xl text-black bi bi-linkedin"></i>
+          <span class="text-black">LinkedIn</span>
+        </div>
+
+        <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://www.linkedin.com/in/eduardo-souza432/"
+          class="bg-black text-white rounded-4xl text-sm px-4 py-2 transition hover:opacity-80"
+        >
+          Acessar
+        </a>
+      </nav>
+    </div>
 
     <footer class="text-zinc-600 text-center">
       <ul class="py-6">
@@ -365,7 +490,7 @@
           >
         </li>
       </ul>
-      <p>Copyright © 2026 Eduardo Souza Santos. Todos os direitos reservados.</p>
+      <p>Copyright © 2026 Eduardo De Souza Santos. Todos os direitos reservados.</p>
     </footer>
   </body>
 </html>
