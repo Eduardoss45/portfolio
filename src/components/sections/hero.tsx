@@ -1,0 +1,55 @@
+import { profile } from '@/data/profile';
+import Image from 'next/image';
+
+function Hero() {
+  return (
+    <section className="mx-auto max-w-5xl px-4 py-12 flex flex-col-reverse md:flex-row items-center justify-between gap-8">
+      <div className="flex-1 flex flex-col items-start text-left">
+        <span className="text-lg font-medium text-muted-foreground">{profile.name}</span>
+        <h1 className="text-4xl md:text-5xl font-bold tracking-tight mt-1">{profile.headline}</h1>
+        <p className="mt-4 max-w-xl text-base text-muted-foreground leading-relaxed">
+          {profile.description}
+        </p>
+
+        <div className="mt-6 flex flex-wrap gap-3">
+          {profile.resumes.map(resume => (
+            <a
+              className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
+              key={resume.id}
+              href={resume.fileUrl}
+              download={`Curriculo-Eduardo-${resume.language}.pdf`}
+            >
+              Baixar {resume.title}
+            </a>
+          ))}
+        </div>
+        <ul className="mt-6 flex items-center gap-4 text-sm text-muted-foreground">
+          {profile.socialLinks.map(social => (
+            <li key={social.url}>
+              <a
+                className="hover:text-foreground transition-colors"
+                href={social.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {social.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className="shrink-0">
+        <Image
+          src={profile.avatar}
+          alt="Foto de perfil de Eduardo"
+          width={150}
+          height={150}
+          priority
+          className="rounded-full object-cover"
+        />
+      </div>
+    </section>
+  );
+}
+
+export default Hero;
