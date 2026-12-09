@@ -23,3 +23,15 @@ export interface Resume {
   language: ResumeLanguage;
   updatedAt?: Date;
 }
+
+export interface WorkExperience {
+  id: string;
+  company: string;
+  role: string;
+  employmentType: string;
+  startDate: string;
+  endDate: string | null;
+  description: string;
+  responsibilities: string[];
+  technologies: string[];
+}
