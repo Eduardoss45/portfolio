@@ -19,7 +19,7 @@ function Hero() {
               href={resume.fileUrl}
               download={`Curriculo-Eduardo-${resume.language}.pdf`}
             >
-              Baixar {resume.title}
+              Baixar CV
             </a>
           ))}
         </div>
@@ -27,7 +27,7 @@ function Hero() {
           {profile.socialLinks.map(social => (
             <li key={social.url}>
               <a
-                className="hover:text-foreground transition-colors"
+                className="rounded-md bg-secondary px-4 py-2 text-sm font-medium text-secondary-foreground hover:bg-secondary/80 transition-colors"
                 href={social.url}
                 target="_blank"
                 rel="noreferrer"
@@ -42,8 +42,8 @@ function Hero() {
         <Image
           src={profile.avatar}
           alt="Foto de perfil de Eduardo"
-          width={150}
-          height={150}
+          width={300}
+          height={300}
           priority
           className="rounded-full object-cover"
         />

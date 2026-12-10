@@ -13,7 +13,6 @@ export default function Experience() {
         </p>
       </div>
 
-      {/* Container da Lista */}
       <div className="space-y-10">
         {experiences.map(experience => (
           <div key={experience.id} className="relative border-l-2 border-border pl-6">
@@ -35,16 +34,15 @@ export default function Experience() {
 
             <h5 className="mt-5 text-sm font-semibold text-foreground">Responsabilidades</h5>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-muted-foreground">
-              {experience.responsibilities.map((responsibility, index) => (
-                <li key={index}>{responsibility}</li>
+              {experience.responsibilities.map(responsibility => (
+                <li key={responsibility}>{responsibility}</li>
               ))}
             </ul>
 
-            {/* Badges de Tecnologias */}
             <div className="mt-5 flex flex-wrap gap-2">
-              {experience.technologies.map((technology, index) => (
+              {experience.technologies.map(technology => (
                 <span
-                  key={index}
+                  key={technology}
                   className="rounded-md bg-secondary px-2.5 py-1 text-xs font-medium text-secondary-foreground"
                 >
                   {technology}
