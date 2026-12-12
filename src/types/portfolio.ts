@@ -14,6 +14,7 @@ export interface Profile {
   avatar: string;
   socialLinks: SocialLink[];
   resumes: Resume[];
+  about: AboutSection;
 }
 
 export interface SocialLink {
@@ -36,7 +37,7 @@ export interface WorkExperience {
   role: string;
   employmentType: string;
   startDate: string;
-  endDate: null;
+  endDate: string | null;
   description: string;
   responsibilities: string[];
   technologies: string[];
@@ -52,4 +53,15 @@ export interface Project {
   repositoryUrl?: string;
   demoUrl?: string;
   coverImage?: string;
+}
+
+export interface AboutSection {
+  eyebrow: string;
+  title: string;
+  blocks: AboutBlock[];
+}
+
+export interface AboutBlock {
+  subtitle: string;
+  description: string;
 }
