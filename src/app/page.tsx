@@ -2,12 +2,14 @@ import About from '@/components/sections/about';
 import Experience from '@/components/sections/experience';
 import Hero from '@/components/sections/hero';
 import Projects from '@/components/sections/projects';
+import Technologies from '@/components/sections/technologies';
 
 export default function Home() {
   return (
     <div>
       <Hero />
       <About />
+      <Technologies />
       <Experience />
       <Projects />
     </div>

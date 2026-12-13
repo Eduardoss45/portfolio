@@ -1,0 +1,46 @@
+import { technologies } from '@/data/technologies';
+import type { TechnologyGroup } from '@/types/portfolio';
+
+interface TechnologyGroupProps {
+  group: TechnologyGroup;
+}
+
+export default function Technologies() {
+  return (
+    <section id="technologies" className="mx-auto max-w-5xl px-4 py-12">
+      <div className="mb-10">
+        <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          {technologies.eyebrow}
+        </span>
+        <h2 className="mt-1 text-3xl font-bold tracking-tight text-foreground">
+          {technologies.title}
+        </h2>
+        <p className="mt-2 text-base text-muted-foreground">{technologies.description}</p>
+      </div>
+
+      <div className="space-y-8">
+        {technologies.groups.map((group, index) => (
+          <Technology key={index} group={group} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function Technology({ group }: TechnologyGroupProps) {
+  return (
+    <div>
+      <h3 className="text-base font-semibold text-foreground">{group.name}</h3>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {group.technologies.map((technology, index) => (
+          <span
+            key={index}
+            className="rounded-md bg-secondary px-2.5 py-1 text-xs font-medium text-secondary-foreground"
+          >
+            {technology}
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}

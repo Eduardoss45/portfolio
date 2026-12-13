@@ -65,3 +65,15 @@ export interface AboutBlock {
   subtitle: string;
   description: string;
 }
+
+export interface TechnologySection {
+  eyebrow: string;
+  title: string;
+  description: string;
+  groups: TechnologyGroup[];
+}
+
+export interface TechnologyGroup {
+  name: string;
+  technologies: string[];
+}

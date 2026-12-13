@@ -45,7 +45,7 @@ function Hero() {
           width={300}
           height={300}
           priority
-          className="rounded-full object-cover"
+          className="rounded-full h-50 w-50 md:h-75 md:w-75 object-cover"
         />
       </div>
     </section>
