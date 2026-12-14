@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowUpRight, Check, Copy, Loader2, Send } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Loader2, Send, X } from 'lucide-react';
 import { contact } from '@/data/contact';
 import {
   Dialog,
@@ -16,7 +16,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
 
 export default function Contact() {
-  const [copied, setCopied] = useState(false);
+  const [copyStatus, setCopyStatus] = useState<'idle' | 'copied' | 'error'>('idle');
   const [open, setOpen] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
@@ -24,13 +24,19 @@ export default function Contact() {
 
   const handleCopyEmail = async () => {
     try {
+      if (!navigator?.clipboard?.writeText) {
+        throw new Error('Clipboard API indisponível');
+      }
       await navigator.clipboard.writeText(contact.email);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {}
+      setCopyStatus('copied');
+    } catch {
+      setCopyStatus('error');
+    } finally {
+      setTimeout(() => setCopyStatus('idle'), 2000);
+    }
   };
 
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = e.currentTarget;
     setIsSubmitting(true);
@@ -96,16 +102,29 @@ export default function Contact() {
               type="button"
               onClick={handleCopyEmail}
               aria-label="Copiar e-mail"
-              title={copied ? 'Copiado!' : 'Copiar e-mail'}
+              title={
+                copyStatus === 'copied'
+                  ? 'Copiado!'
+                  : copyStatus === 'error'
+                    ? 'Não foi possível copiar'
+                    : 'Copiar e-mail'
+              }
               className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
             >
-              {copied ? (
+              {copyStatus === 'copied' ? (
                 <Check className="h-4 w-4 text-emerald-500" />
+              ) : copyStatus === 'error' ? (
+                <X className="h-4 w-4 text-destructive" />
               ) : (
                 <Copy className="h-4 w-4" />
               )}
             </button>
           </div>
+          {copyStatus === 'error' && (
+            <p className="mt-1.5 text-xs text-destructive">
+              Não foi possível copiar automaticamente. Selecione o e-mail acima para copiar.
+            </p>
+          )}
         </div>
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4">

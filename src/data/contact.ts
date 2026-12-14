@@ -7,7 +7,6 @@ export const contact: ContactSection = {
   description:
     'Estou aberto a oportunidades como Backend Engineer, projetos freelance ou trocas técnicas sobre arquitetura e sistemas distribuídos.',
   email: 'santos934510@gmail.com',
-  location: 'Franca, SP — Brasil',
   socialLinks: [
     {
       name: 'linkedin',

@@ -1,4 +1,4 @@
-import { ElementType } from 'react';
+import type { ElementType } from 'react';
 
 export type SocialPlatform = 'linkedin' | 'github' | 'portfolio' | 'behance' | 'x' | 'whatsapp';
 export type ResumeLanguage = 'pt-BR' | 'en-US' | 'es-ES';
@@ -86,6 +86,15 @@ export interface ContactSection {
   title: string;
   description: string;
   email: string;
-  location: string;
   socialLinks: SocialLink[];
+}
+
+export interface NavigationItem {
+  label: string;
+  href: string;
+}
+
+export interface NavigationSection {
+  brand: string;
+  items: NavigationItem[];
 }
