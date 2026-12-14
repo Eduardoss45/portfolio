@@ -44,7 +44,7 @@ export default function Projects() {
   );
 }
 
-export function ProjectCard({ project }: ProjectCardProps) {
+function ProjectCard({ project }: ProjectCardProps) {
   const coverImage = project.coverImage || FALLBACK_IMAGE;
   const isSvg = coverImage.split('?')[0].toLowerCase().endsWith('.svg');
 

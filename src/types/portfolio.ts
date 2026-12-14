@@ -1,4 +1,6 @@
-export type SocialPlatform = 'linkedin' | 'github' | 'portfolio' | 'behance' | 'x';
+import { ElementType } from 'react';
+
+export type SocialPlatform = 'linkedin' | 'github' | 'portfolio' | 'behance' | 'x' | 'whatsapp';
 export type ResumeLanguage = 'pt-BR' | 'en-US' | 'es-ES';
 export type ProjectCategory =
   | 'personal-product'
@@ -21,6 +23,7 @@ export interface SocialLink {
   name: SocialPlatform;
   url: string;
   username?: string;
+  icon?: ElementType;
 }
 
 export interface Resume {
@@ -76,4 +79,13 @@ export interface TechnologySection {
 export interface TechnologyGroup {
   name: string;
   technologies: string[];
+}
+
+export interface ContactSection {
+  eyebrow: string;
+  title: string;
+  description: string;
+  email: string;
+  location: string;
+  socialLinks: SocialLink[];
 }

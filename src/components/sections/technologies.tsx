@@ -19,22 +19,22 @@ export default function Technologies() {
       </div>
 
       <div className="space-y-8">
-        {technologies.groups.map((group, index) => (
-          <Technology key={index} group={group} />
+        {technologies.groups.map(group => (
+          <TechnologyGroup key={group.name} group={group} />
         ))}
       </div>
     </section>
   );
 }
 
-export function Technology({ group }: TechnologyGroupProps) {
+function TechnologyGroup({ group }: TechnologyGroupProps) {
   return (
     <div>
       <h3 className="text-base font-semibold text-foreground">{group.name}</h3>
       <div className="mt-3 flex flex-wrap gap-2">
-        {group.technologies.map((technology, index) => (
+        {group.technologies.map(technology => (
           <span
-            key={index}
+            key={technology}
             className="rounded-md bg-secondary px-2.5 py-1 text-xs font-medium text-secondary-foreground"
           >
             {technology}
