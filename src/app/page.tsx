@@ -1,3 +1,4 @@
+import Footer from '@/components/layout/footer';
 import Navbar from '@/components/layout/navbar';
 import About from '@/components/sections/about';
 import Contact from '@/components/sections/contact';
@@ -16,6 +17,7 @@ export default function Home() {
       <Experience />
       <Projects />
       <Contact />
+      <Footer />
     </div>
   );
 }
