@@ -2,7 +2,7 @@ import { experiences } from '@/data/experience';
 
 export default function Experience() {
   return (
-    <section className="mx-auto max-w-5xl px-4 py-12">
+    <section id="experience" className="mx-auto max-w-5xl scroll-mt-16 px-4 py-12">
       <div className="mb-10">
         <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           Trajetória Profissional

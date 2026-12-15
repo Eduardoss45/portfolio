@@ -1,5 +1,3 @@
-import type { ElementType } from 'react';
-
 export type SocialPlatform = 'linkedin' | 'github' | 'portfolio' | 'behance' | 'x' | 'whatsapp';
 export type ResumeLanguage = 'pt-BR' | 'en-US' | 'es-ES';
 export type ProjectCategory =
@@ -23,7 +21,6 @@ export interface SocialLink {
   name: SocialPlatform;
   url: string;
   username?: string;
-  icon?: ElementType;
 }
 
 export interface Resume {

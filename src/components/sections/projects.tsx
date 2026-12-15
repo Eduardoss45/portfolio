@@ -24,7 +24,7 @@ const FALLBACK_IMAGE = '/images/project-fallback.svg';
 
 export default function Projects() {
   return (
-    <section className="mx-auto max-w-5xl px-4 py-12">
+    <section id="projects" className="mx-auto max-w-5xl scroll-mt-16 px-4 py-12">
       <div className="mb-10">
         <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           Trabalhos Selecionados

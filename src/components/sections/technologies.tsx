@@ -7,7 +7,7 @@ interface TechnologyGroupProps {
 
 export default function Technologies() {
   return (
-    <section id="technologies" className="mx-auto max-w-5xl px-4 py-12">
+    <section id="technologies" className="mx-auto max-w-5xl scroll-mt-16 px-4 py-12">
       <div className="mb-10">
         <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           {technologies.eyebrow}

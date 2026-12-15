@@ -1,5 +1,6 @@
 import { profile } from '@/data/profile';
 import { contact } from '@/data/contact';
+import SocialLinks from '@/components/layout/social-links';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -15,24 +16,7 @@ export default function Footer() {
             <span className="mt-1 block text-sm text-muted-foreground">{profile.headline}</span>
           </div>
 
-          <div className="flex items-center gap-4">
-            {contact.socialLinks.map(link => {
-              const Icon = link.icon;
-              return (
-                <a
-                  key={link.name}
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={link.name}
-                  title={link.username ?? link.name}
-                  className="text-muted-foreground transition-colors hover:text-foreground"
-                >
-                  {Icon ? <Icon className="h-5 w-5" /> : <span>{link.name}</span>}
-                </a>
-              );
-            })}
-          </div>
+          <SocialLinks links={contact.socialLinks} />
         </div>
 
         <div className="mt-8 flex flex-col justify-between gap-4 border-t border-border pt-8 text-xs text-muted-foreground sm:flex-row sm:items-center">

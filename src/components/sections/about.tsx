@@ -4,7 +4,7 @@ export default function About() {
   const about = profile.about;
 
   return (
-    <section id="about" className="mx-auto max-w-5xl px-4 py-12">
+    <section id="about" className="mx-auto max-w-5xl scroll-mt-16 px-4 py-12">
       <div>
         <span className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
           {about.eyebrow}

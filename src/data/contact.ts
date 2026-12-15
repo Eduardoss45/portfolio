@@ -1,5 +1,7 @@
-import { FaGithub, FaLinkedin, FaWhatsapp } from 'react-icons/fa';
 import type { ContactSection } from '@/types/portfolio';
+
+const whatsappMessage =
+  'Olá, Eduardo! Acessei seu portfólio e gostaria de conversar sobre uma possível oportunidade ou colaboração profissional.';
 
 export const contact: ContactSection = {
   eyebrow: 'Contato',
@@ -10,21 +12,18 @@ export const contact: ContactSection = {
   socialLinks: [
     {
       name: 'linkedin',
-      url: 'https://linkedin.com',
+      url: 'https://www.linkedin.com/in/eduardo-souza432/',
       username: 'eduardo-souza432',
-      icon: FaLinkedin,
     },
     {
       name: 'github',
-      url: 'https://github.com',
+      url: 'https://github.com/Eduardoss45',
       username: 'Eduardoss45',
-      icon: FaGithub,
     },
     {
       name: 'whatsapp',
-      url: 'https://wa.me',
+      url: `https://wa.me/5516997724259?text=${encodeURIComponent(whatsappMessage)}`,
       username: '+55 16 99772-4259',
-      icon: FaWhatsapp,
     },
   ],
 };

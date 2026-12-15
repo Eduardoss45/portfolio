@@ -9,14 +9,16 @@ import Technologies from '@/components/sections/technologies';
 
 export default function Home() {
   return (
-    <div>
+    <div className="flex min-h-full flex-1 flex-col">
       <Navbar />
-      <Hero />
-      <About />
-      <Technologies />
-      <Experience />
-      <Projects />
-      <Contact />
+      <main className="flex-1">
+        <Hero />
+        <About />
+        <Experience />
+        <Projects />
+        <Technologies />
+        <Contact />
+      </main>
       <Footer />
     </div>
   );

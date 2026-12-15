@@ -1,19 +1,27 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
 const RATE_LIMIT_MAX = 3;
 const requestLog = new Map<string, number[]>();
 
+function pruneExpiredEntries(now: number): void {
+  for (const [key, timestamps] of requestLog) {
+    const active = timestamps.filter(time => now - time < RATE_LIMIT_WINDOW_MS);
+    if (active.length === 0) {
+      requestLog.delete(key);
+    } else if (active.length !== timestamps.length) {
+      requestLog.set(key, active);
+    }
+  }
+}
+
 function isRateLimited(ip: string): boolean {
   const now = Date.now();
-  const timestamps = requestLog.get(ip) ?? [];
-  const recent = timestamps.filter(time => now - time < RATE_LIMIT_WINDOW_MS);
+  pruneExpiredEntries(now);
 
+  const recent = requestLog.get(ip) ?? [];
   if (recent.length >= RATE_LIMIT_MAX) {
-    requestLog.set(ip, recent);
     return true;
   }
 
@@ -26,7 +34,8 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(request: Request) {
   const forwardedFor = request.headers.get('x-forwarded-for');
-  const ip = forwardedFor ? forwardedFor.split(',')[0].trim() : 'unknown';
+  const realIp = request.headers.get('x-real-ip');
+  const ip = forwardedFor?.split(',')[0]?.trim() || realIp?.trim() || 'unknown';
 
   if (isRateLimited(ip)) {
     return NextResponse.json(
@@ -78,10 +87,11 @@ export async function POST(request: Request) {
     );
   }
 
+  const apiKey = process.env.RESEND_API_KEY;
   const fromEmail = process.env.CONTACT_FROM_EMAIL ?? 'Portfólio <onboarding@resend.dev>';
   const toEmail = process.env.CONTACT_TO_EMAIL;
 
-  if (!process.env.RESEND_API_KEY || !toEmail) {
+  if (!apiKey || !toEmail) {
     console.error('Variáveis de ambiente de e-mail não configuradas.');
     return NextResponse.json(
       { error: 'Serviço de envio indisponível no momento.' },
@@ -90,6 +100,7 @@ export async function POST(request: Request) {
   }
 
   try {
+    const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
       from: fromEmail,
       to: toEmail,

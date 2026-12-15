@@ -1,7 +1,10 @@
 import { profile } from '@/data/profile';
+import { SOCIAL_PLATFORM_META } from '@/components/layout/social-links';
 import Image from 'next/image';
 
 function Hero() {
+  const resumeFilePrefix = profile.name.trim().replace(/\s+/g, '-');
+
   return (
     <section className="mx-auto max-w-5xl px-4 py-12 flex flex-col-reverse md:flex-row items-center justify-between gap-8">
       <div className="flex-1 flex flex-col items-start text-left">
@@ -17,22 +20,22 @@ function Hero() {
               className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
               key={resume.id}
               href={resume.fileUrl}
-              download={`Curriculo-Eduardo-${resume.language}.pdf`}
+              download={`Curriculo-${resumeFilePrefix}-${resume.language}.pdf`}
             >
               Baixar CV
             </a>
           ))}
         </div>
-        <ul className="mt-6 flex items-center gap-4 text-sm text-muted-foreground">
+        <ul className="mt-6 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
           {profile.socialLinks.map(social => (
             <li key={social.url}>
               <a
                 className="rounded-md bg-secondary px-4 py-2 text-sm font-medium text-secondary-foreground hover:bg-secondary/80 transition-colors"
                 href={social.url}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
               >
-                {social.name}
+                {SOCIAL_PLATFORM_META[social.name].label}
               </a>
             </li>
           ))}
@@ -41,7 +44,7 @@ function Hero() {
       <div className="shrink-0">
         <Image
           src={profile.avatar}
-          alt="Foto de perfil de Eduardo"
+          alt={`Foto de perfil de ${profile.name}`}
           width={300}
           height={300}
           priority
