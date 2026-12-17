@@ -31,7 +31,7 @@ export interface Resume {
   updatedAt?: Date;
 }
 
-export interface WorkExperience {
+export interface Experience {
   id: string;
   company: string;
   role: string;
@@ -66,7 +66,7 @@ export interface AboutBlock {
   description: string;
 }
 
-export interface TechnologySection {
+export interface Technology {
   eyebrow: string;
   title: string;
   description: string;

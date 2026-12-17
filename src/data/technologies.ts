@@ -1,6 +1,6 @@
-import type { TechnologySection } from '@/types/portfolio';
+import type { Technology } from '@/types/portfolio';
 
-export const technologies: TechnologySection = {
+export const technologies: Technology = {
   eyebrow: 'Stack & Ferramentas',
   title: 'Tecnologias que utilizo no dia a dia',
   description:

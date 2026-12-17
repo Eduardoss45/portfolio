@@ -1,11 +1,14 @@
-import { technologies } from '@/data/technologies';
-import type { TechnologyGroup } from '@/types/portfolio';
+import type { Technology, TechnologyGroup } from '@/types/portfolio';
+
+interface TechnologiesProps {
+  technologies: Technology;
+}
 
 interface TechnologyGroupProps {
   group: TechnologyGroup;
 }
 
-export default function Technologies() {
+export default function Technologies({ technologies }: TechnologiesProps) {
   return (
     <section id="technologies" className="mx-auto max-w-5xl scroll-mt-16 px-4 py-12">
       <div className="mb-10">

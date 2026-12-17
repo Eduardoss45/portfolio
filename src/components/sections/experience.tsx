@@ -1,6 +1,10 @@
-import { experiences } from '@/data/experience';
+import type { Experience as ExperienceItem } from '@/types/portfolio';
 
-export default function Experience() {
+interface ExperienceProps {
+  experiences: ExperienceItem[];
+}
+
+export default function Experience({ experiences }: ExperienceProps) {
   return (
     <section id="experience" className="mx-auto max-w-5xl scroll-mt-16 px-4 py-12">
       <div className="mb-10">

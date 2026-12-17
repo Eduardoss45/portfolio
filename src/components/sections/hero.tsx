@@ -1,8 +1,12 @@
-import { profile } from '@/data/profile';
 import { SOCIAL_PLATFORM_META } from '@/components/layout/social-links';
 import Image from 'next/image';
+import type { Profile } from '@/types/portfolio';
 
-function Hero() {
+interface HeroProps {
+  profile: Profile;
+}
+
+function Hero({ profile }: HeroProps) {
   const resumeFilePrefix = profile.name.trim().replace(/\s+/g, '-');
 
   return (

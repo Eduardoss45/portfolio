@@ -1,6 +1,6 @@
-import type { WorkExperience } from '@/types/portfolio';
+import type { Experience } from '@/types/portfolio';
 
-export const experiences: WorkExperience[] = [
+export const experiences: Experience[] = [
   {
     id: '0',
     company: 'NovaTech Soluções Digitais',

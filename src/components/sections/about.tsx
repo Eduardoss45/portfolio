@@ -1,6 +1,10 @@
-import { profile } from '@/data/profile';
+import type { Profile } from '@/types/portfolio';
 
-export default function About() {
+interface AboutProps {
+  profile: Profile;
+}
+
+export default function About({ profile }: AboutProps) {
   const about = profile.about;
 
   return (

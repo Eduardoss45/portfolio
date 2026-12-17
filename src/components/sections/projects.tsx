@@ -1,7 +1,10 @@
-import { projects } from '@/data/projects';
 import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import type { Project, ProjectCategory, ProjectStatus } from '@/types/portfolio';
+
+interface ProjectsProps {
+  projects: Project[];
+}
 
 interface ProjectCardProps {
   project: Project;
@@ -22,7 +25,7 @@ const statusLabels: Record<ProjectStatus, string> = {
 
 const FALLBACK_IMAGE = '/images/project-fallback.svg';
 
-export default function Projects() {
+export default function Projects({ projects }: ProjectsProps) {
   return (
     <section id="projects" className="mx-auto max-w-5xl scroll-mt-16 px-4 py-12">
       <div className="mb-10">
